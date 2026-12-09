@@ -242,17 +242,6 @@ Active messages, deleted markers, and WAL-recovered strings are combined into a 
 
 Message timestamps are converted from milliseconds into a human-readable date and time.
 
-### 5. Evidence Integrity
-
-SHA-256 hashes are calculated for the database and WAL files to help verify evidence integrity.
-
-An evidence log can record:
-
-* Acquisition time
-* Database path
-* WAL path
-* WAL SHA-256 hash
-
 ### 6. Report Generation
 
 The tool can generate:
