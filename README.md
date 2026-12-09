@@ -157,7 +157,6 @@ A **Streamlit-based interface** is provided for uploading forensic artifacts and
 * Examine WAL files for recoverable message remnants.
 * Identify active and deleted message records.
 * Build a chronological forensic timeline.
-* Preserve evidence integrity using SHA-256 hashing.
 * Export recovered information as CSV.
 * Generate structured HTML forensic reports.
 * Support analysis of decrypted WhatsApp database files.
@@ -251,7 +250,6 @@ An evidence log can record:
 
 * Acquisition time
 * Database path
-* Database SHA-256 hash
 * WAL path
 * WAL SHA-256 hash
 
@@ -275,7 +273,6 @@ The decryption workflow uses an extracted WhatsApp key and produces a decrypted 
 * **Pandas**
 * **Streamlit**
 * **Android Debug Bridge (ADB)**
-* **SHA-256**
 * **HTML**
 * **CSV**
 * **WhatsApp SQLite/WAL artifacts**
